@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+3:"static/chunks/c15bf2b0-f2713490e9846b67.js"
+4:"static/chunks/7896-1c88acbf145eaa55.js"
+5:"static/chunks/8500-4053435c9d8b3720.js"
+6:"static/chunks/9021-8f00789a75a8ae82.js"
+7:"static/chunks/1213-812e8778fabc1381.js"
+8:"static/chunks/177-d12719d93fbaf32b.js"
+9:"static/chunks/app/layout-8be18168d8d7aa9e.js"
+a:I[68881,["5592","$3","7896","$4","8500","$5","9021","$6","1213","$7","177","$8","7177","$9"],"default"]
+b:I[57121,[],""]
+c:"static/chunks/app/error-b535d252fa18191c.js"
+d:I[17267,["8039","$c"],"default"]
+e:I[74581,[],""]
+f:"static/chunks/app/not-found-8f100a0fe1af1ed4.js"
+10:I[98500,["8500","$5","4345","$f"],""]
+12:"static/chunks/9039-906b9425204d0997.js"
+13:"static/chunks/app/page-a6b1ecc2000c7a6f.js"
+14:I[14617,["7896","$4","8500","$5","9039","$12","177","$8","8974","$13"],"default"]
+15:I[90484,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[90484,[],"$18"]
+1b:"MetadataBoundary"
+1c:I[90484,[],"$1b"]
+1e:I[27123,[],"default",1]
+:HL["/_next/static/media/904be59b21bd51cb-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0d077718a0865f19.css","style"]
+:HL["/_next/static/css/d338836b4b0c7b58.css","style"]
+2:["$","iframe",null,{"src":"https://www.googletagmanager.com/ns.html?id=GTM-NVH92839","height":"0","width":"0","style":{"display":"none","visibility":"hidden"}}]
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{}],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d077718a0865f19.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d338836b4b0c7b58.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_b021ee","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"async":true,"src":"https://www.googletagmanager.com/gtm.js?id=GTM-NVH92839"}],["$","script",null,{"id":"gtm-init","dangerouslySetInnerHTML":{"__html":"window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());"}}]]}],["$","body",null,{"className":"bg-brand-background text-brand-content selection:bg-brand-primary/10 selection:text-brand-primary font-sans","suppressHydrationWarning":true,"children":[["$","noscript",null,{"children":"$2"}],["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$d","errorStyles":[],"errorScripts":null,"template":["$","$Le",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"min-h-[70vh] flex flex-col items-center justify-center text-center px-4","children":[["$","h1",null,{"className":"text-6xl font-bold text-[#1955A6] mb-4","children":"404"}],["$","h2",null,{"className":"text-2xl font-semibold text-slate-800 mb-4","children":"Page Not Found"}],["$","p",null,{"className":"text-slate-600 mb-8 max-w-md","children":"The page you are looking for might have been removed, had its name changed, or is temporarily unavailable."}],["$","$L10",null,{"href":"/","className":"bg-[#1955A6] text-white px-6 py-3 rounded-full font-medium hover:bg-[#1955A6]/90 transition-colors","children":"Return Home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"TgyvzH1BgnezolT1GuxRj"}
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1f:I[86869,[],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Vaccine manufacturing company in India - TechInvention"}],["$","meta","1",{"name":"description","content":"TechInvention advances vaccine manufacturing and biopharmaceutical development in India through integrated R&D, GMP manufacturing and consulting services."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://techinvention.com/"}],["$","meta","4",{"property":"og:title","content":"Vaccine manufacturing company in India - TechInvention"}],["$","meta","5",{"property":"og:description","content":"TechInvention advances vaccine manufacturing and biopharmaceutical development in India through integrated R&D, GMP manufacturing and consulting services."}],["$","meta","6",{"property":"og:url","content":"https://techinvention.com/"}],["$","meta","7",{"property":"og:site_name","content":"TechInvention"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Vaccine manufacturing company in India - TechInvention"}],["$","meta","12",{"name":"twitter:description","content":"TechInvention advances vaccine manufacturing and biopharmaceutical development in India through integrated R&D, GMP manufacturing and consulting services."}],["$","link","13",{"rel":"icon","href":"/favicon.ico?v=2"}],["$","link","14",{"rel":"apple-touch-icon","href":"/favicon.ico?v=2"}],["$","$L1f","15",{}]]
