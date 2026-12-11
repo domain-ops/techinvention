@@ -1,14 +1,10 @@
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
   compress: true,
   poweredByHeader: false,
   output: process.env.STATIC_EXPORT === 'true' ? 'export' : undefined,
   basePath: process.env.BASE_PATH || '',
   trailingSlash: true,
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   typescript: {
     ignoreBuildErrors: true,
   },
