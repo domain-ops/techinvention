@@ -7,20 +7,20 @@ const basePath = process.env.BASE_PATH || '';
 
 // Row 1 Static Paths
 const ROW_1 = [
-    '/consulting-page-images/Asian_Development_Bank_logo.svg.png',
-    '/consulting-page-images/BVI.jpg',
-    '/consulting-page-images/CII.jpg',
-    '/consulting-page-images/MOH-Ethiopia.jpg',
-    '/consulting-page-images/International_AIDS_Vaccine_Initiative_logo.svg.png',
+    { src: '/consulting-page-images/Asian_Development_Bank_logo.svg.png', alt: 'Asian Development Bank (ADB)' },
+    { src: '/consulting-page-images/BVI.jpg', alt: 'Botswana Vaccine Institute (BVI)' },
+    { src: '/consulting-page-images/CII.jpg', alt: 'Confederation of Indian Industry (CII)' },
+    { src: '/consulting-page-images/MOH-Ethiopia.jpg', alt: 'Ministry of Health - Ethiopia' },
+    { src: '/consulting-page-images/International_AIDS_Vaccine_Initiative_logo.svg.png', alt: 'International AIDS Vaccine Initiative (IAVI)' },
 ];
 
 // Row 2 Static Paths
 const ROW_2 = [
-    '/consulting-page-images/pradan-logo-1.png',
-    '/consulting-page-images/TCSB.png',
-    '/consulting-page-images/unopsv1-01.jpg',
-    '/consulting-page-images/WHO.jpg',
-    '/consulting-page-images/sbi-caps.png',
+    { src: '/consulting-page-images/pradan-logo-1.png', alt: 'PRADAN (Professional Assistance for Development Action)' },
+    { src: '/consulting-page-images/TCSB.png', alt: 'Ministry of Health of the Republic of Turkey (Türkiye Cumhuriyeti Sağlık Bakanlığı)' },
+    { src: '/consulting-page-images/unopsv1-01.jpg', alt: 'United Nations Office for Project Services (UNOPS)' },
+    { src: '/consulting-page-images/WHO.jpg', alt: 'World Health Organization (WHO)' },
+    { src: '/consulting-page-images/sbi-caps.png', alt: 'SBI Capital Markets Limited (SBICAPS)' },
 ];
 
 import { useLanguage } from '../../../context/LanguageContext';
@@ -56,14 +56,14 @@ const ClientLogos = () => {
                         animate={{ x: ["0%", "-25%"] }}
                         transition={{ ease: "linear", duration: 20, repeat: Infinity }}
                     >
-                        {ROW_1_REPEATED.map((src, index) => (
+                        {ROW_1_REPEATED.map((logo, index) => (
                             <div 
                                 key={`row1-${index}`} 
                                 className="w-[140px] h-[70px] md:w-[190px] md:h-[95px] shrink-0 flex-shrink-0 flex items-center justify-center p-2"
                             >
                                 <img 
-                                    src={`${basePath}${src}`} 
-                                    alt="Client Logo" 
+                                    src={`${basePath}${logo.src}`} 
+                                    alt={logo.alt} 
                                     loading="lazy"
                                     decoding="async"
                                     className="max-w-full max-h-full w-auto h-auto object-contain"
@@ -81,14 +81,14 @@ const ClientLogos = () => {
                         animate={{ x: ["-25%", "0%"] }}
                         transition={{ ease: "linear", duration: 20, repeat: Infinity }}
                     >
-                        {ROW_2_REPEATED.map((src, index) => (
+                        {ROW_2_REPEATED.map((logo, index) => (
                             <div 
                                 key={`row2-${index}`} 
                                 className="w-[140px] h-[70px] md:w-[190px] md:h-[95px] shrink-0 flex-shrink-0 flex items-center justify-center p-2"
                             >
                                 <img 
-                                    src={`${basePath}${src}`} 
-                                    alt="Client Logo" 
+                                    src={`${basePath}${logo.src}`} 
+                                    alt={logo.alt} 
                                     loading="lazy"
                                     decoding="async"
                                     className="max-w-full max-h-full w-auto h-auto object-contain"

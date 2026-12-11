@@ -11,6 +11,7 @@ interface Slide {
     desc: string;
     tag: string;
     image: string;
+    href?: string;
 }
 
 interface AccordionSliderProps {
@@ -23,7 +24,7 @@ const AccordionSlider: React.FC<AccordionSliderProps> = ({ slides }) => {
     if (lower.includes('consult')) return '/consulting';
     if (lower.includes('r&d') || lower.includes('rnd') || lower.includes('research')) return '/rnd';
     if (lower.includes('licens')) return '/products';
-    if (lower.includes('manufactur') || lower.includes('commercial')) return '/cdmo';
+    if (lower.includes('manufactur') || lower.includes('commercial') || lower.includes('scale')) return '/cdmo';
     return '#';
   };
     const { t } = useLanguage();
@@ -100,7 +101,7 @@ const AccordionSlider: React.FC<AccordionSliderProps> = ({ slides }) => {
                                     <p className="text-white/95 text-[14px] sm:text-[15px] md:text-[16px] xl:text-[17px] font-normal leading-relaxed mb-5 md:mb-6 max-w-xl">
                                         {slide.desc}
                                     </p>
-                                    <Link href={getLink(slide.tag)} className="inline-block">
+                                    <Link href={slide.href || getLink(slide.tag)} className="inline-block">
                                         <motion.button 
                                             whileHover={{ scale: 1.05 }}
                                             whileTap={{ scale: 0.95 }}
