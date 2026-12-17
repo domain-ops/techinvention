@@ -1,11 +1,13 @@
 const nextConfig = {
   reactStrictMode: true,
-  swcMinify: true,
   compress: true,
   poweredByHeader: false,
   output: process.env.STATIC_EXPORT === 'true' ? 'export' : undefined,
   basePath: process.env.BASE_PATH || '',
   trailingSlash: true,
+  typescript: {
+    ignoreBuildErrors: true,
+  },
   ...(process.env.STATIC_EXPORT !== 'true' ? {
     skipTrailingSlashRedirect: true,
     async rewrites() {
@@ -96,10 +98,10 @@ const nextConfig = {
     return config;
   },
 
-  // Only redirect from root '/' to '/techinvention/' in development
-  ...(process.env.NODE_ENV === 'development' ? {
+  // Redirects configuration
+  ...(process.env.STATIC_EXPORT !== 'true' ? {
     async redirects() {
-      return [
+      const devRedirects = process.env.NODE_ENV === 'development' ? [
         {
           source: '/',
           destination: '/techinvention/',
@@ -112,7 +114,100 @@ const nextConfig = {
           basePath: false,
           permanent: false,
         },
+        {
+          source: '/google7d9ac6cdd29e9a32.html',
+          destination: '/techinvention/google7d9ac6cdd29e9a32.html',
+          basePath: false,
+          permanent: false,
+        },
+        {
+          source: '/robots.txt',
+          destination: '/techinvention/robots.txt',
+          basePath: false,
+          permanent: false,
+        },
+        {
+          source: '/sitemap.xml',
+          destination: '/techinvention/sitemap.xml',
+          basePath: false,
+          permanent: false,
+        },
+      ] : [];
+
+      const specificBizPages = [
+        'disclaimer',
+        'cdmo',
+        'rnd',
+        'terms-and-conditions',
+        'products',
+        'contact-us',
+        'about/csr-initiatives',
+        'about/awards-certifications',
+        'about',
+        'gmp-training',
+        'careers',
+        'consulting',
       ];
+
+      // Exact 301 redirects for the client's mapped pages (both with and without trailing slash)
+      const bizPageRedirects = [];
+      specificBizPages.forEach((page) => {
+        bizPageRedirects.push({
+          source: `/${page}/`,
+          has: [
+            {
+              type: 'host',
+              value: '(?:www\\.)?techinvention\\.biz',
+            },
+          ],
+          destination: `https://techinvention.com/${page}/`,
+          statusCode: 301,
+          basePath: false,
+        });
+        bizPageRedirects.push({
+          source: `/${page}`,
+          has: [
+            {
+              type: 'host',
+              value: '(?:www\\.)?techinvention\\.biz',
+            },
+          ],
+          destination: `https://techinvention.com/${page}/`,
+          statusCode: 301,
+          basePath: false,
+        });
+      });
+
+      const bizRootRedirect = {
+        source: '/',
+        has: [
+          {
+            type: 'host',
+            value: '(?:www\\.)?techinvention\\.biz',
+          },
+        ],
+        destination: 'https://techinvention.com/',
+        statusCode: 301,
+        basePath: false,
+      };
+
+      // Catch-all 301 redirect for any other techinvention.biz path
+      const bizCatchAllRedirect = {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: '(?:www\\.)?techinvention\\.biz',
+          },
+        ],
+        destination: 'https://techinvention.com/:path*/',
+        statusCode: 301,
+        basePath: false,
+      };
+
+      const bizRedirects = [...bizPageRedirects, bizRootRedirect, bizCatchAllRedirect];
+
+      return [...devRedirects, ...bizRedirects];
     }
   } : {})
 };

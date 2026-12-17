@@ -112,6 +112,28 @@ const Footer = () => {
                                     <FooterLink href="/contact-us">{t('navbar.contactUs') || "Contact Us"}</FooterLink>
                                 </li>
                             </ul>
+
+                            {/* D&B D-U-N-S Registered Trust Seal */}
+                            <div className="mt-8 pt-4 border-t border-brand-gray-light/10 w-fit">
+                                {/* D&B Trust Seal Script as per D&B integration guidelines */}
+                                <script src="https://dunsregistered.dnb.com" type="text/javascript" async />
+                                <div className="w-[114px] h-[97px] overflow-hidden">
+                                    <iframe
+                                        id="Iframe1"
+                                        src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
+                                        width="114px"
+                                        height="97px"
+                                        frameBorder="0"
+                                        scrolling="no"
+                                        allowTransparency={true}
+                                        title="D&B D-U-N-S Registered Seal"
+                                        className="border-0 overflow-hidden"
+                                    />
+                                </div>
+                                <p className="text-[11px] text-brand-gray-light font-semibold tracking-wider mt-1">
+                                    D-U-N-S® 860394435
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>

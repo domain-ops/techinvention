@@ -39,6 +39,9 @@ export const english = {
         "csr": "CSR",
         "awardsCertifications": "Awards & Certifications",
         "announcements": [
+            "🤝 Bringing an industry perspective to the national dialogue, Our CEO Syed Ahmed participated in the consultation forum on advancing vaccine adjuvant science in India.",
+            "🤝 Our CEO, Syed Ahmed, and Associate Director, Safia Syeda, participated in the World Vaccine Congress Europe 2026 in Amsterdam to explore strategic partnerships in novel vaccine adjuvants for the AMR pipeline.",
+            "📈 TechInvention achieves three consecutive years of growth in its Dun & Bradstreet SME Risk Score, rising from 81% in 2024 to 83% in 2026.",
             "🏆 TechInvention recognized in Forbes India Select 200, featured among companies with Global Business Potential, reflecting the company's rapid growth and industry leadership.",
             "🏆 Honoured with the \"Best Vaccine Efforts of the Year\" award at the BioSpectrum India Excellence Awards 2025.",
             "🤝 Proud to receive support from the Technology Development Board (TDB) for our NexGen Vaccine initiative.",
@@ -500,7 +503,7 @@ export const english = {
         "title": "High-Impact Projects"
     },
     "horizon": {
-        "title": "High-impact One Health Research & Innovation ZONe (HORIZON)",
+        "title": "Vaccine Development and R&D at HORIZON, Our BSL-2 Pilot-GMP Facility",
         "subtitle": "Research & Development (R&D)",
         "desc": "TechInvention's state-of-the-art R&D facility, the High-impact One Health Research & Innovation ZONe (HORIZON), is designed to accelerate vaccine innovation by supporting end-to-end research from proof-of-concept development through preclinical advancement for priority infectious diseases and antimicrobial resistance (AMR)-associated pathogens.",
         "gcmcTitle": "Global Collaborative Centre for Medical Countermeasures (GCMC)",
@@ -746,7 +749,7 @@ export const english = {
         "phases": {
             "rd": "Discovery",
             "poc": "Proof-of-Concept",
-            "preClinical": "Pre-clinical",
+            "preClinical": "Preclinical",
             "phase12": "Phase 1/2"
         },
         "milestonesTitle": "Anticipated Key Milestones",
@@ -766,27 +769,12 @@ export const english = {
         },
         "items": [
             {
-                "name": "Pneumococcal Conjugate Vaccine (16-valent)",
-                "progress": 75,
+                "name": "Meningococcal B Vaccine",
+                "progress": 65,
                 "color": "#1955A6"
             },
             {
-                "name": "Hexavalent Meningococcal Vaccine (ABCYWX)",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Meningococcal B Vaccine",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Shigella Vaccine",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Pan-Salmonella Vaccine",
+                "name": "Hexavalent Meningococcal Vaccine",
                 "progress": 50,
                 "color": "#129B9C"
             },
@@ -798,6 +786,26 @@ export const english = {
             {
                 "name": "Tuberculosis Vaccine",
                 "progress": 50,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Pan-Salmonella Vaccine",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Shigella - Salmonella Vaccine",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "RSV Vaccine",
+                "progress": 23,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Hepatitis B Vaccine",
+                "progress": 23,
                 "color": "#129B9C"
             }
         ],
@@ -980,7 +988,9 @@ export const english = {
             "title": "Location & Address",
             "desc": "Visit our corporate office or connect with us directly for partnership discussions, product enquiries, strategic collaborations and institutional communication.",
             "gcmcTitle": "Corporate Office & Manufacturing Site (GCMC)",
-            "horizonTitle": "R&D Centre (HORIZON)"
+            "gcmcAddress": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710",
+            "horizonTitle": "R&D Centre (HORIZON)",
+            "horizonAddress": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710"
         },
         "introP1": "Whether you are exploring partnerships, product enquiries, R&D collaborations, scale-up and manufacturing opportunities or consultancy support for capacity building, our team would be pleased to hear from you.",
         "introP2": "TechInvention works with partners across global health systems to move science closer to meaningful public health impact.",
@@ -1190,7 +1200,7 @@ export const english = {
     },
     "strategicAdvisory": {
         "tag": "Strategic Technical Advisory",
-        "title": "Strategic Advisory & Tech Consulting",
+        "title": "Biopharma Consulting and GMP Facility Design Consultants",
         "intro": "Building resilient healthcare and biomanufacturing ecosystems through strategy, science and execution.",
         "sections": [
             {
@@ -1315,6 +1325,7 @@ export const english = {
         ]
     },
     "cdmo": {
+        "tag": "Vaccine Biopharma and Pharmaceutical CDMO Manufacturing",
         "title": "Global Collaborative Centre for Medical Countermeasures (GCMC)",
         "subtitle": "Integrated Full-Cycle Vaccine Development & Manufacturing Facility",
         "description": "TechInvention's Global Collaborative Centre for Medical Countermeasures (GCMC) is an Integrated Full-Cycle Vaccine Development & Manufacturing Facility designed to accelerate the journey from scientific discovery to global health impact.\n\nDeveloped in alignment with international GMP standards, GCMC brings together vaccine process development, manufacturing scale-up, technology transfer, analytical testing, quality systems, regulatory support, drug product manufacturing, digital innovation, and sustainable infrastructure within one integrated facility.",
@@ -1847,9 +1858,9 @@ export const english = {
     "contactDocs": {
         "connectDesc": "Whether you are exploring partnerships, product enquiries, R&D collaborations, scale-up and manufacturing opportunities or consultancy support for capacity building, our team would be pleased to hear from you. TechInvention works with partners across global health systems to move science closer to meaningful public health impact.",
         "address1Title": "Corporate Office and Manufacturing Site",
-        "address1": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Thane, Maharashtra, 400710",
+        "address1": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710",
         "address2Title": "Bio-Innovation Centre (HORIZON)",
-        "address2": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Thane, Maharashtra, 400710",
+        "address2": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710",
         "phone": "+91 22 4005 2123",
         "email": "connect@techinvention.com",
         "title": "Product & Technical Documentation Request",
@@ -1921,7 +1932,7 @@ export const english = {
         "pipelineTitle": "Infectious Diseases Pipeline",
         "discovery": "Discovery",
         "poc": "Proof-of-Concept",
-        "preclinical": "Pre-clinical",
+        "preclinical": "Preclinical",
         "phase12": "Phase 1/2",
         "facilityFeatures": [
             {
@@ -1969,13 +1980,14 @@ export const english = {
             }
         ],
         "pipelineItems": [
-            "Pneumococcal Conjugate Vaccine (16-valent)",
-            "Hexavalent Meningococcal Vaccine (ABCYWX)",
-            "Pan-Salmonella Vaccine",
-            "Shigella Vaccine",
             "Meningococcal B Vaccine",
+            "Hexavalent Meningococcal Vaccine",
             "Malaria Vaccine",
-            "Tuberculosis Vaccine"
+            "Tuberculosis Vaccine",
+            "Pan-Salmonella Vaccine",
+            "Shigella - Salmonella Vaccine",
+            "RSV Vaccine",
+            "Hepatitis B Vaccine"
         ],
         "title": "Research & Development",
         "subtitle": "Next-Generation Biotech Discoveries",
@@ -2010,6 +2022,21 @@ export const english = {
             "badge": "Scientific Collaboration & Infrastructure",
             "title": "BSL-2 Lab",
             "desc": "TechInvention inaugurated its BSL-2 R&D lab at the Regional Centre for Biotechnology's BSC BioNEST Bioincubator (RCB BBB) on December 6, 2022, in the presence of notable figures from the biotech industry and academia, as well as representatives from other start-ups."
+        },
+        "initiative4": {
+            "badge": "Vaccine Research Support",
+            "title": "Supporting Vaccine Research through a 10-Litre Fermenter | 2022–23",
+            "desc": "TechInvention provided ₹15.95 lakh towards a 10-litre fermenter for the BSL-2 laboratory at the Regional Centre for Biotechnology, strengthening infrastructure for bioprocess development and vaccine research."
+        },
+        "initiative5": {
+            "badge": "Research, Education & Training",
+            "title": "Advancing Scientific Research, Education and Training | 2023–24",
+            "desc": "With financial support of ₹18.03 lakh, TechInvention backed research and development projects, education and training at the Regional Centre for Biotechnology and the Research Innovation Incubation Design Laboratory Foundation."
+        },
+        "initiative6": {
+            "badge": "One Health & Community Relief",
+            "title": "Supporting GUNI-ORBIT and the PM CARES Fund | 2024–26",
+            "desc": "TechInvention extended ₹32.35 lakh to Ganpat University’s One Health Research Biotechnology Hub (GUNI-ORBIT) to support education and research. A further donation of ₹3.81 lakh to the PM CARES Fund brought its total support across these two years to ₹36.16 lakh."
         }
     },
     "publications": {

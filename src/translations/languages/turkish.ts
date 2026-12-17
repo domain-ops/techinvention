@@ -39,6 +39,9 @@ export const turkish = {
         "csr": "CSR",
         "awardsCertifications": "Ödüller ve Sertifikalar",
         "announcements": [
+            "🤝 Ulusal diyaloğa sektör perspektifini taşıyan CEO'muz Syed Ahmed, Hindistan'da aşı adjuvanı biliminin ilerletilmesine yönelik istişare forumuna katıldı.",
+            "🤝 CEO'muz Syed Ahmed ve Direktör Yardımcımız Safia Syeda, AMR ürün geliştirme portföyü için yeni aşı adjuvanları alanındaki stratejik ortaklık fırsatlarını değerlendirmek üzere Amsterdam'da düzenlenen World Vaccine Congress Europe 2026'ya katıldı.",
+            "📈 TechInvention, Dun & Bradstreet KOBİ Risk Skoru'nda üst üste üç yıl büyüme kaydederek 2024'teki %81 seviyesinden 2026'da %83'e yükseldi.",
             "🏆 TechInvention, Forbes India Select 200 listesinde tanındı ve küresel iş potansiyeline sahip şirketler arasında gösterildi; bu, şirketin hızlı büyümesini ve sektördeki liderliğini yansıtmaktadır.",
             "🏆 BioSpectrum India Excellence Awards 2025’te \"Yılın En İyi Aşı Çalışmaları\" ödülüyle onurlandırıldı.",
             "🤝 NexGen Aşı girişimimiz için Teknoloji Geliştirme Kurulu’nun (TDB) desteğini almaktan gurur duyuyoruz",
@@ -761,27 +764,12 @@ export const turkish = {
         },
         "items": [
             {
-                "name": "Pnömokok Konjuge Aşısı (16-valanlı)",
-                "progress": 75,
+                "name": "Meningokok B Aşısı",
+                "progress": 65,
                 "color": "#1955A6"
             },
             {
-                "name": "Heksavalan Meningokok Aşısı (ABCYWX)",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Pan-Salmonella Aşısı",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Shigella Aşısı",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Meningokok B Aşısı",
+                "name": "Heksavalan Meningokok Aşısı",
                 "progress": 50,
                 "color": "#129B9C"
             },
@@ -793,6 +781,26 @@ export const turkish = {
             {
                 "name": "Tüberküloz Aşısı",
                 "progress": 50,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Pan-Salmonella Aşısı",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Shigella - Salmonella Aşısı",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "RSV Aşısı",
+                "progress": 23,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Hepatit B Aşısı",
+                "progress": 23,
                 "color": "#129B9C"
             }
         ],
@@ -1014,16 +1022,16 @@ export const turkish = {
             "title": "Konum ve Adres",
             "desc": "İş ortaklığı görüşmeleri, ürün talepleri, stratejik iş birlikleri ve kurumsal iletişim için kurumsal ofisimizi ziyaret edebilir veya doğrudan bizimle iletişime geçebilirsiniz.",
             "gcmcTitle": "Kurumsal Ofis ve Üretim Tesisi (GCMC)",
-            "gcmcAddress": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Thane, Maharashtra, 400710",
+            "gcmcAddress": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710",
             "horizonTitle": "R&D Merkezi (HORIZON)",
-            "horizonAddress": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Thane, Maharashtra",
+            "horizonAddress": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710",
             "corporate": {
                 "title": "Kurumsal Ofis ve Üretim Tesisi (GCMC)",
-                "address": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Thane, Maharashtra, 400710"
+                "address": "Plot No. EL-40, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710"
             },
             "rnd": {
                 "title": "R&D Merkezi (HORIZON)",
-                "address": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Thane, Maharashtra"
+                "address": "EL-125, Mahape MIDC Electric Zone, MIDC Industrial Area, Mahape Village, Navi Mumbai, Maharashtra, 400710"
             },
             "phoneLabel": "Telefonla İletişim",
             "emailLabel": "E-posta Adresi"
@@ -2314,13 +2322,14 @@ export const turkish = {
             }
         ],
         "pipelineItems": [
-            "Pnömokok Konjuge Aşısı (16-valanlı)",
-            "Heksavalan Meningokok Aşısı (ABCYWX)",
-            "Pan-Salmonella Aşısı",
-            "Shigella Aşısı",
             "Meningokok B Aşısı",
+            "Heksavalan Meningokok Aşısı",
             "Sıtma Aşısı",
-            "Tüberküloz Aşısı"
+            "Tüberküloz Aşısı",
+            "Pan-Salmonella Aşısı",
+            "Shigella - Salmonella Aşısı",
+            "RSV Aşısı",
+            "Hepatit B Aşısı"
         ],
         "pilotGmpTitle": "Pilot-GMP Özellikleri",
         "ecoTitle": "Ekolojik Ayak İzi",
@@ -2400,8 +2409,10 @@ export const turkish = {
         "connectNow": "Şimdi Bağlanın"
     },
     "csr": {
+        "heading": "Kurumsal Sosyal Sorumluluk (KSS) Girişimi",
         "title": "Girişimlerimiz",
         "subtitle": "CSR'nin; herkes için uygun maliyetli, kabul edilebilir ve erişilebilir sağlık hizmetleri aracılığıyla daha fazla sağlık eşitliği sağlama yönündeki ortak hedefimize ulaşmak için işletmenin tüm paydaşlarını kapsayan bir yaklaşım benimsemesi gerektiğine inanıyoruz.",
+        "readNewsArticle": "Haber Makalesini Oku",
         "initiative1": {
             "badge": "Ar-Ge Desteği",
             "title": "PU- TechInvention Katkısı",
@@ -2417,8 +2428,21 @@ export const turkish = {
             "title": "BSL-2 Laboratuvarı",
             "desc": "TechInvention, 6 Aralık 2022 tarihinde, biyoteknoloji sektörü ve akademiden önde gelen isimlerin yanı sıra diğer girişimlerin temsilcilerinin katılımıyla, Regional Centre for Biotechnology'nin BSC BioNEST Bioincubator (RCB BBB) bünyesindeki BSL-2 R&D laboratuvarının açılışını gerçekleştirdi."
         },
-        "heading": "Kurumsal Sosyal Sorumluluk (CSR)",
-        "readNewsArticle": "Haber Makalesini Oku"
+        "initiative4": {
+            "badge": "Aşı Araştırmaları Desteği",
+            "title": "10 Litrelik Fermentör ile Aşı Araştırmalarının Desteklenmesi | 2022–23",
+            "desc": "TechInvention, Regional Centre for Biotechnology bünyesindeki BSL-2 laboratuvarına 10 litrelik bir fermentör sağlanması için ₹15.95 lakh tutarında katkıda bulunarak biyoproses geliştirme ve aşı araştırmaları altyapısını güçlendirdi."
+        },
+        "initiative5": {
+            "badge": "Bilimsel Araştırma ve Eğitim",
+            "title": "Bilimsel Araştırma, Eğitim ve Mesleki Eğitimin Geliştirilmesi | 2023–24",
+            "desc": "TechInvention, ₹18.03 lakh tutarındaki mali destekle Regional Centre for Biotechnology ve Research Innovation Incubation Design Laboratory Foundation bünyesindeki araştırma ve geliştirme projelerini, eğitim ve mesleki eğitim faaliyetlerini destekledi."
+        },
+        "initiative6": {
+            "badge": "Tek Sağlık ve Toplumsal Yardım",
+            "title": "GUNI-ORBIT ve PM CARES Fonunun Desteklenmesi | 2024–26",
+            "desc": "TechInvention, eğitim ve araştırmayı desteklemek amacıyla Ganpat Üniversitesinin Tek Sağlık Araştırma Biyoteknoloji Merkezine (GUNI-ORBIT) ₹32.35 lakh tutarında destek sağladı. PM CARES Fonuna yapılan ₹3.81 lakh tutarındaki ek bağışla, bu iki yıldaki toplam desteği ₹36.16 lakh tutarına ulaştı."
+        }
     },
     "publications": {
         "title": "Yayınlarımız",

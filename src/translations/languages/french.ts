@@ -39,6 +39,9 @@ export const french = {
         "csr": "CSR",
         "awardsCertifications": "Récompenses et certifications",
         "announcements": [
+            "🤝 Apportant une perspective industrielle au dialogue national, notre PDG, Syed Ahmed, a participé au forum de consultation consacré à l'avancement de la science des adjuvants vaccinaux en Inde.",
+            "🤝 Notre PDG, Syed Ahmed, et notre directrice associée, Safia Syeda, ont participé au World Vaccine Congress Europe 2026 à Amsterdam afin d'explorer des partenariats stratégiques dans le domaine des nouveaux adjuvants vaccinaux pour le portefeuille de projets liés à la résistance aux antimicrobiens (RAM).",
+            "📈 TechInvention enregistre une hausse de son score de risque PME Dun & Bradstreet pour la troisième année consécutive, passant de 81 % en 2024 à 83 % en 2026.",
             "🏆 TechInvention a été reconnue dans Forbes India Select 200 et mise en avant parmi les entreprises présentant un potentiel commercial mondial, reflétant la croissance rapide et le leadership de l'entreprise dans l'industrie.",
             "🏆 Honorée par le prix « Meilleurs efforts en matière de vaccins de l'année » lors des BioSpectrum India Excellence Awards 2025.",
             "🤝 Fiers de bénéficier du soutien du Conseil de Développement Technologique (TDB) pour notre initiative de vaccins NexGen.",
@@ -758,27 +761,12 @@ export const french = {
         },
         "items": [
             {
-                "name": "Vaccin conjugué contre le pneumocoque (16-valent)",
-                "progress": 75,
+                "name": "Vaccin contre le méningocoque B",
+                "progress": 65,
                 "color": "#1955A6"
             },
             {
-                "name": "Vaccin hexavalent contre le méningocoque (ABCYWX)",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Vaccin pan-salmonella",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Vaccin contre Shigella",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Vaccin contre le méningocoque B",
+                "name": "Vaccin hexavalent contre le méningocoque",
                 "progress": 50,
                 "color": "#129B9C"
             },
@@ -790,6 +778,26 @@ export const french = {
             {
                 "name": "Vaccin contre la tuberculose",
                 "progress": 50,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vaccin pan-salmonella",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vaccin contre Shigella - Salmonella",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vaccin contre le VRS",
+                "progress": 23,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vaccin contre l'hépatite B",
+                "progress": 23,
                 "color": "#129B9C"
             }
         ],
@@ -1008,16 +1016,16 @@ export const french = {
             "title": "Localisation et adresse",
             "desc": "Rendez-vous à notre siège social ou contactez-nous directement pour discuter de partenariats, poser des questions sur nos produits, établir des collaborations stratégiques ou communiquer avec les institutions.",
             "gcmcTitle": "Siège social et site de production (GCMC)",
-            "gcmcAddress": "Parcelle n° EL-40, Mahape MIDC Electric Zone, Zone industrielle MIDC, village de Mahape, Navi Mumbai, Thane, Maharashtra, 400710",
+            "gcmcAddress": "Parcelle n° EL-40, Mahape MIDC Electric Zone, Zone industrielle MIDC, village de Mahape, Navi Mumbai, Maharashtra, 400710",
             "horizonTitle": "Centre de R&D (HORIZON)",
-            "horizonAddress": "EL-125, Mahape MIDC Electric Zone, Zone industrielle MIDC, Village de Mahape, Navi Mumbai, Thane, Maharashtra",
+            "horizonAddress": "EL-125, Mahape MIDC Electric Zone, Zone industrielle MIDC, Village de Mahape, Navi Mumbai, Maharashtra, 400710",
             "corporate": {
                 "title": "Siège social et site de production (GCMC)",
-                "address": "Parcelle n° EL-40, Mahape MIDC Electric Zone, Zone industrielle MIDC, village de Mahape, Navi Mumbai, Thane, Maharashtra, 400710"
+                "address": "Parcelle n° EL-40, Mahape MIDC Electric Zone, Zone industrielle MIDC, village de Mahape, Navi Mumbai, Maharashtra, 400710"
             },
             "rnd": {
                 "title": "Centre de R&D (HORIZON)",
-                "address": "EL-125, Mahape MIDC Electric Zone, Zone industrielle MIDC, Village de Mahape, Navi Mumbai, Thane, Maharashtra"
+                "address": "EL-125, Mahape MIDC Electric Zone, Zone industrielle MIDC, Village de Mahape, Navi Mumbai, Maharashtra, 400710"
             }
         }
     },
@@ -2333,13 +2341,14 @@ export const french = {
             }
         ],
         "pipelineItems": [
-            "Vaccin conjugué contre le pneumocoque (16-valent)",
-            "Vaccin hexavalent contre le méningocoque (ABCYWX)",
-            "Vaccin pan-salmonella",
-            "Vaccin contre Shigella",
             "Vaccin contre le méningocoque B",
+            "Vaccin hexavalent contre le méningocoque",
             "Vaccin contre le paludisme",
-            "Vaccin contre la tuberculose"
+            "Vaccin contre la tuberculose",
+            "Vaccin pan-salmonella",
+            "Vaccin contre Shigella - Salmonella",
+            "Vaccin contre le VRS",
+            "Vaccin contre l'hépatite B"
         ],
         "pilotGmpTitle": "Caractéristiques du site pilote conforme aux normes GMP",
         "ecoTitle": "Empreinte écologique",
@@ -2436,6 +2445,21 @@ export const french = {
             "badge": "Collaboration Scientifique et Infrastructure",
             "title": "Laboratoire BSL-2",
             "desc": "TechInvention a inauguré son laboratoire de R&D BSL-2 au sein du bioincubateur BSC BioNEST du Centre régional de biotechnologie (RCB BBB) le 6 décembre 2022, en présence de personnalités éminentes du secteur des biotechnologies et du monde universitaire, ainsi que de représentants d’autres start-ups."
+        },
+        "initiative4": {
+            "badge": "Soutien à la recherche sur les vaccins",
+            "title": "Soutenir la recherche sur les vaccins grâce à un fermenteur de 10 litres | 2022–23",
+            "desc": "TechInvention a apporté ₹15.95 lakh pour un fermenteur de 10 litres destiné au laboratoire BSL-2 du Regional Centre for Biotechnology, renforçant ainsi les infrastructures de développement des bioprocédés et de recherche sur les vaccins."
+        },
+        "initiative5": {
+            "badge": "Recherche scientifique, éducation et formation",
+            "title": "Faire progresser la recherche scientifique, l’éducation et la formation | 2023–24",
+            "desc": "Grâce à un soutien financier de ₹18.03 lakh, TechInvention a soutenu des projets de recherche et développement, ainsi que l’éducation et la formation au Regional Centre for Biotechnology et à la Research Innovation Incubation Design Laboratory Foundation."
+        },
+        "initiative6": {
+            "badge": "One Health et secours communautaire",
+            "title": "Soutenir GUNI-ORBIT et le fonds PM CARES | 2024–26",
+            "desc": "TechInvention a accordé ₹32.35 lakh au One Health Research Biotechnology Hub (GUNI-ORBIT) de Ganpat University pour soutenir l’éducation et la recherche. Un don supplémentaire de ₹3.81 lakh au fonds PM CARES a porté son soutien total sur ces deux années à ₹36.16 lakh."
         }
     },
     "publications": {

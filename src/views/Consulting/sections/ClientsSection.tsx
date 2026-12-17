@@ -6,16 +6,16 @@ import { SplitTitle } from '../../../components/Common/SplitTitle';
 const basePath = process.env.BASE_PATH || '';
 
 const LOGOS = [
-    '/consulting-page-images/Asian_Development_Bank_logo.svg.png',
-    '/consulting-page-images/BVI.jpg',
-    '/consulting-page-images/CII.jpg',
-    '/consulting-page-images/MOH-Ethiopia.jpg',
-    '/consulting-page-images/International_AIDS_Vaccine_Initiative_logo.svg.png',
-    '/consulting-page-images/pradan-logo-1.png',
-    '/consulting-page-images/TCSB.png',
-    '/consulting-page-images/unopsv1-01.jpg',
-    '/consulting-page-images/WHO.jpg',
-    '/consulting-page-images/sbi-caps.png',
+    { src: '/consulting-page-images/Asian_Development_Bank_logo.svg.png', alt: 'Asian Development Bank (ADB)' },
+    { src: '/consulting-page-images/BVI.jpg', alt: 'Botswana Vaccine Institute (BVI)' },
+    { src: '/consulting-page-images/CII.jpg', alt: 'Confederation of Indian Industry (CII)' },
+    { src: '/consulting-page-images/MOH-Ethiopia.jpg', alt: 'Ministry of Health - Ethiopia' },
+    { src: '/consulting-page-images/International_AIDS_Vaccine_Initiative_logo.svg.png', alt: 'International AIDS Vaccine Initiative (IAVI)' },
+    { src: '/consulting-page-images/pradan-logo-1.png', alt: 'PRADAN (Professional Assistance for Development Action)' },
+    { src: '/consulting-page-images/TCSB.png', alt: 'Ministry of Health of the Republic of Turkey (Türkiye Cumhuriyeti Sağlık Bakanlığı)' },
+    { src: '/consulting-page-images/unopsv1-01.jpg', alt: 'United Nations Office for Project Services (UNOPS)' },
+    { src: '/consulting-page-images/WHO.jpg', alt: 'World Health Organization (WHO)' },
+    { src: '/consulting-page-images/sbi-caps.png', alt: 'SBI Capital Markets Limited (SBICAPS)' },
 ];
 
 import { useLanguage } from '../../../context/LanguageContext';
@@ -42,14 +42,14 @@ const ClientsSection = () => {
             {/* Desktop Grid Layout */}
             <div className="hidden md:block max-w-5xl mx-auto px-6">
                 <div className="grid grid-cols-5 gap-x-16 gap-y-12">
-                    {LOGOS.map((src, index) => (
+                    {LOGOS.map((logo, index) => (
                         <div 
                             key={index} 
                             className="flex items-center justify-center h-[75px] w-full"
                         >
                             <img 
-                                src={`${basePath}${src}`} 
-                                alt="Client Logo" 
+                                src={`${basePath}${logo.src}`} 
+                                alt={logo.alt} 
                                 className="max-w-full max-h-[75px] w-auto h-auto object-contain"
                                 style={{ maxWidth: '100%', maxHeight: '75px', width: 'auto', height: 'auto' }}
                             />
@@ -65,14 +65,14 @@ const ClientsSection = () => {
                     animate={{ x: ["0%", "-50%"] }}
                     transition={{ ease: "linear", duration: 15, repeat: Infinity }}
                 >
-                    {[...LOGOS, ...LOGOS].map((src, index) => (
+                    {[...LOGOS, ...LOGOS].map((logo, index) => (
                         <div 
                             key={index} 
                             className="w-[150px] h-[60px] flex items-center justify-center p-2 flex-shrink-0 shrink-0"
                         >
                             <img 
-                                src={`${basePath}${src}`} 
-                                alt="Client Logo" 
+                                src={`${basePath}${logo.src}`} 
+                                alt={logo.alt} 
                                 className="max-w-full max-h-full w-auto h-auto object-contain"
                                 style={{ maxWidth: '100%', maxHeight: '100%', width: 'auto', height: 'auto' }}
                             />

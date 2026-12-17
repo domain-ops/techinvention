@@ -39,6 +39,9 @@ export const spanish = {
         "csr": "CSR",
         "awardsCertifications": "Premios y certificaciones",
         "announcements": [
+            "🤝 Aportando una perspectiva del sector al diálogo nacional, nuestro CEO, Syed Ahmed, participó en el foro de consulta sobre el avance de la ciencia de los adyuvantes vacunales en India.",
+            "🤝 Nuestro CEO, Syed Ahmed, y la Directora Asociada, Safia Syeda, participaron en el World Vaccine Congress Europe 2026 en Ámsterdam para explorar alianzas estratégicas en nuevos adyuvantes vacunales para la cartera de proyectos contra la resistencia a los antimicrobianos (RAM).",
+            "📈 TechInvention logra tres años consecutivos de crecimiento en su puntaje de riesgo para PYMES de Dun & Bradstreet, pasando del 81 % en 2024 al 83 % en 2026.",
             "🏆 TechInvention fue reconocida en Forbes India Select 200 y fue destacada entre las empresas con potencial empresarial global, reflejando el rápido crecimiento y el liderazgo de la compañía en la industria.",
             "🏆 Honrada con el premio \"Mejores Esfuerzos en Vacunas del Año\" en los BioSpectrum India Excellence Awards 2025.",
             "🤝 Orgullosos de recibir el apoyo de la Junta de Desarrollo Tecnológico (TDB) para nuestra iniciativa de Vacunas NexGen.",
@@ -770,27 +773,12 @@ export const spanish = {
         },
         "items": [
             {
-                "name": "Vacuna conjugada antineumocócica (16-valente)",
-                "progress": 75,
+                "name": "Vacuna meningocócica B",
+                "progress": 65,
                 "color": "#1955A6"
             },
             {
-                "name": "Vacuna meningocócica hexavalente (ABCYWX)",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Vacuna meningocócica B",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Vacuna contra Shigella",
-                "progress": 50,
-                "color": "#129B9C"
-            },
-            {
-                "name": "Vacuna contra Pan-Salmonella",
+                "name": "Vacuna meningocócica hexavalente",
                 "progress": 50,
                 "color": "#129B9C"
             },
@@ -802,6 +790,26 @@ export const spanish = {
             {
                 "name": "Vacuna contra la tuberculosis",
                 "progress": 50,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vacuna contra Pan-Salmonella",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vacuna contra Shigella - Salmonella",
+                "progress": 45,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vacuna contra el VRS",
+                "progress": 23,
+                "color": "#129B9C"
+            },
+            {
+                "name": "Vacuna contra la hepatitis B",
+                "progress": 23,
                 "color": "#129B9C"
             }
         ],
@@ -2006,13 +2014,14 @@ export const spanish = {
             }
         ],
         "pipelineItems": [
-            "Vacuna conjugada antineumocócica (16-valente)",
-            "Vacuna meningocócica hexavalente (ABCYWX)",
-            "Vacuna contra Pan-Salmonella",
-            "Vacuna contra Shigella",
             "Vacuna meningocócica B",
+            "Vacuna meningocócica hexavalente",
             "Vacuna contra la malaria",
-            "Vacuna contra la tuberculosis"
+            "Vacuna contra la tuberculosis",
+            "Vacuna contra Pan-Salmonella",
+            "Vacuna contra Shigella - Salmonella",
+            "Vacuna contra el VRS",
+            "Vacuna contra la hepatitis B"
         ]
     },
     "gmpTraining": {
@@ -2045,6 +2054,21 @@ export const spanish = {
             "badge": "Colaboración Científica e Infraestructura",
             "title": "Laboratorio BSL-2",
             "desc": "TechInvention inauguró su laboratorio BSL-2 de I+D en la bioincubadora BSC BioNEST del Regional Centre for Biotechnology (RCB BBB) el 6 de diciembre de 2022, en presencia de destacadas figuras de la industria biotecnológica y el ámbito académico, así como de representantes de otras startups."
+        },
+        "initiative4": {
+            "badge": "Apoyo a la investigación de vacunas",
+            "title": "Apoyo a la investigación de vacunas mediante un fermentador de 10 litros | 2022–23",
+            "desc": "TechInvention aportó ₹15.95 lakh para un fermentador de 10 litros destinado al laboratorio BSL-2 del Regional Centre for Biotechnology, fortaleciendo la infraestructura para el desarrollo de bioprocesos y la investigación de vacunas."
+        },
+        "initiative5": {
+            "badge": "Investigación, educación y formación",
+            "title": "Impulso a la investigación científica, la educación y la formación | 2023–24",
+            "desc": "Con un apoyo financiero de ₹18.03 lakh, TechInvention respaldó proyectos de investigación y desarrollo, educación y formación en el Regional Centre for Biotechnology y la Research Innovation Incubation Design Laboratory Foundation."
+        },
+        "initiative6": {
+            "badge": "One Health y ayuda comunitaria",
+            "title": "Apoyo a GUNI-ORBIT y al fondo PM CARES | 2024–26",
+            "desc": "TechInvention aportó ₹32.35 lakh al One Health Research Biotechnology Hub (GUNI-ORBIT) de Ganpat University para apoyar la educación y la investigación. Una donación adicional de ₹3.81 lakh al fondo PM CARES elevó su apoyo total durante estos dos años a ₹36.16 lakh."
         }
     },
     "publications": {
