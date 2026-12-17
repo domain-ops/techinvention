@@ -6,6 +6,36 @@ const nextConfig = {
   output: process.env.STATIC_EXPORT === 'true' ? 'export' : undefined,
   basePath: process.env.BASE_PATH || '',
   trailingSlash: true,
+  ...(process.env.STATIC_EXPORT !== 'true' ? {
+    skipTrailingSlashRedirect: true,
+    async rewrites() {
+      const wpBlogOrigin = (process.env.WP_BLOG_ORIGIN || 'https://wp.techinvention.com').replace(/\/$/, '');
+      return {
+        beforeFiles: [
+          {
+            source: '/blog',
+            destination: `${wpBlogOrigin}/blog/`,
+            basePath: false,
+          },
+          {
+            source: '/blog/',
+            destination: `${wpBlogOrigin}/blog/`,
+            basePath: false,
+          },
+          {
+            source: '/blog/:path*/',
+            destination: `${wpBlogOrigin}/blog/:path*/`,
+            basePath: false,
+          },
+          {
+            source: '/blog/:path*',
+            destination: `${wpBlogOrigin}/blog/:path*`,
+            basePath: false,
+          },
+        ],
+      };
+    },
+  } : {}),
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production' ? { exclude: ['error'] } : false,
   },
