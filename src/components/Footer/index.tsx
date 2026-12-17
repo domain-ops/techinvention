@@ -17,9 +17,14 @@ const FooterLink = ({ href, isExternal, children }: { href: string, isExternal?:
 
     const className = "group cursor-pointer block w-full";
 
-    if (isExternal) {
+    if (isExternal || href.startsWith('http') || href.startsWith('mailto')) {
         return (
-            <a href={href} target={href.startsWith('mailto') ? undefined : "_blank"} rel={href.startsWith('mailto') ? undefined : "noopener noreferrer"} className={className}>
+            <a
+                href={href}
+                target={isExternal && !href.startsWith('mailto') ? "_blank" : undefined}
+                rel={isExternal && !href.startsWith('mailto') ? "noopener noreferrer" : undefined}
+                className={className}
+            >
                 {content}
             </a>
         );
@@ -69,6 +74,9 @@ const Footer = () => {
                                 <li>
                                     <FooterLink href="/about/awards-certifications">{t('navbar.awardsCertifications') || "Awards & Certifications"}</FooterLink>
                                 </li>
+                                <li>
+                                    <FooterLink href="https://techinvention.com/blog">{t('navbar.blog') || "Blog"}</FooterLink>
+                                </li>
                             </ul>
                         </div>
 
@@ -113,22 +121,38 @@ const Footer = () => {
                                 </li>
                             </ul>
 
-                            {/* D&B D-U-N-S Registered Trust Seal */}
+                            {/* D&B D-U-N-S Registered & ESG Registered Trust Seals */}
                             <div className="mt-8 pt-4 border-t border-brand-gray-light/10 w-fit">
-                                {/* D&B Trust Seal Script as per D&B integration guidelines */}
+                                {/* D&B Trust Seal & ESG Seal Scripts as per D&B integration guidelines */}
                                 <script src="https://dunsregistered.dnb.com" type="text/javascript" async />
-                                <div className="w-[114px] h-[97px] overflow-hidden">
-                                    <iframe
-                                        id="Iframe1"
-                                        src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
-                                        width="114px"
-                                        height="97px"
-                                        frameBorder="0"
-                                        scrolling="no"
-                                        allowTransparency={true}
-                                        title="D&B D-U-N-S Registered Seal"
-                                        className="border-0 overflow-hidden"
-                                    />
+                                <script src="https://dunsregistered.dnb.com/ESG.js" type="text/javascript" async />
+                                <div className="flex flex-wrap items-center gap-4">
+                                    <div className="w-[114px] h-[97px] overflow-hidden">
+                                        <iframe
+                                            id="Iframe1"
+                                            src="https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1"
+                                            width="114px"
+                                            height="97px"
+                                            frameBorder="0"
+                                            scrolling="no"
+                                            allowTransparency={true}
+                                            title="D&B D-U-N-S Registered Seal"
+                                            className="border-0 overflow-hidden"
+                                        />
+                                    </div>
+                                    <div className="w-[114px] h-[97px] overflow-hidden">
+                                        <iframe
+                                            id="esg-seal-iframe"
+                                            src="https://profiles.dunsregistered.com/ESGSeal.aspx"
+                                            width="114px"
+                                            height="97px"
+                                            frameBorder="0"
+                                            scrolling="no"
+                                            allowTransparency={true}
+                                            title="D&B ESG Registered Seal"
+                                            className="border-0 overflow-hidden"
+                                        />
+                                    </div>
                                 </div>
                                 <p className="text-[11px] text-brand-gray-light font-semibold tracking-wider mt-1">
                                     D-U-N-S® 860394435

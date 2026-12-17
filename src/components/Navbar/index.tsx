@@ -116,7 +116,7 @@ const Navbar = () => {
         }
     };
 
-    const mainNavItems = [
+    const mainNavItems: { key: string; label: string; href: string; isExternal?: boolean }[] = [
         { key: 'home', label: t('navbar.home') || 'Home', href: '/' },
         { key: 'company', label: t('navbar.company') || 'Company', href: '/about' },
         { key: 'rnd', label: t('navbar.rnd') || 'R&D', href: '/rnd' },
@@ -124,6 +124,7 @@ const Navbar = () => {
         { key: 'consulting', label: t('navbar.consulting') || 'Consulting', href: '/consulting' },
         { key: 'products', label: t('navbar.products') || 'Products', href: '/products' },
         { key: 'gmp', label: t('navbar.training') || 'Training', href: '/gmp-training' },
+        { key: 'blog', label: t('navbar.blog') || 'Blog', href: 'https://techinvention.com/blog', isExternal: true },
         { key: 'careers', label: t('navbar.careers') || 'Careers', href: '/careers' },
         { key: 'contact', label: t('navbar.contactUs') || 'Contact Us', href: '/contact-us' },
     ];
@@ -265,6 +266,20 @@ const Navbar = () => {
                                                 />
                                             )}
                                         </span>
+                                    ) : navItem.isExternal ? (
+                                        <a
+                                            href={navItem.href}
+                                            className="px-1 lg:px-2 py-2 text-[13px] 2xl:text-[14px] font-semibold tracking-wide transition-all relative flex items-center gap-1 whitespace-nowrap group/link text-black"
+                                        >
+                                            <span className="relative block overflow-hidden">
+                                                <span className="block transition-transform duration-300 ease-[cubic-bezier(0.76,0,0.24,1)] group-hover/link:translate-y-[120%]">
+                                                    {navItem.label}
+                                                </span>
+                                                <span className="absolute inset-0 block -translate-y-[120%] transition-transform duration-300 ease-[cubic-bezier(0.76,0,0.24,1)] group-hover/link:translate-y-0 text-brand-primary">
+                                                    {navItem.label}
+                                                </span>
+                                            </span>
+                                        </a>
                                     ) : (
                                         <Link 
                                             href={navItem.href}
@@ -442,6 +457,14 @@ const Navbar = () => {
                                             <span className="text-lg font-medium tracking-wide text-black">{navItem.label}</span>
                                             <ChevronDown size={16} className={`text-gray-400 transition-transform duration-300 ${openMobileMenus.includes(navItem.key) ? 'rotate-180' : ''}`} />
                                         </button>
+                                    ) : navItem.isExternal ? (
+                                        <a
+                                            href={navItem.href}
+                                            onClick={() => setIsMenuOpen(false)}
+                                            className="w-full flex items-center justify-between outline-none"
+                                        >
+                                            <span className="text-lg font-medium tracking-wide text-black">{navItem.label}</span>
+                                        </a>
                                     ) : (
                                         <Link 
                                             href={navItem.href}
