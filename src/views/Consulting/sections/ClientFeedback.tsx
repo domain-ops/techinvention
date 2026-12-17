@@ -11,10 +11,10 @@ export default function ClientFeedback() {
 
     const feedbackDocuments = [
         { 
-            src: "/feedback-4.png", 
-            pdf: "/articales/Certificate_IAVI_TechInvention.pdf", 
-            title: "IAVI Certificate of Acknowledgement",
-            alt: "Client Feedback Letter - IAVI" 
+            src: "/feedback-1.jpg", 
+            pdf: "/articales/Letter of Appreciation - Techinvention Lifecare Pvt. Ltd.pdf", 
+            title: "WHO Letter of Appreciation",
+            alt: "Client Feedback Letter - WHO" 
         },
         { 
             src: "/feedback-3.jpg", 
@@ -23,16 +23,16 @@ export default function ClientFeedback() {
             alt: "Client Feedback Letter - UNOPS Biosafety & Biosecurity Training" 
         },
         { 
+            src: "/feedback-4.png", 
+            pdf: "/articales/Certificate_IAVI_TechInvention.pdf", 
+            title: "IAVI Certificate of Acknowledgement",
+            alt: "Client Feedback Letter - IAVI" 
+        },
+        { 
             src: "/feedback-2.jpg", 
             pdf: "/articales/Feedback letter for Vaccine Analytics Training.pdf", 
             title: "UNOPS Vaccine Analytics Training",
             alt: "Client Feedback Letter - UNOPS Vaccine Analytics Training" 
-        },
-        { 
-            src: "/feedback-1.jpg", 
-            pdf: "/articales/Letter of Appreciation - Techinvention Lifecare Pvt. Ltd.pdf", 
-            title: "WHO Letter of Appreciation",
-            alt: "Client Feedback Letter - WHO" 
         }
     ];
 

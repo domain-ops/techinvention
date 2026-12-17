@@ -14,7 +14,7 @@ const LOGOS = [
     { src: '/consulting-page-images/pradan-logo-1.png', alt: 'PRADAN (Professional Assistance for Development Action)' },
     { src: '/consulting-page-images/TCSB.png', alt: 'Ministry of Health of the Republic of Turkey (Türkiye Cumhuriyeti Sağlık Bakanlığı)' },
     { src: '/consulting-page-images/unopsv1-01.jpg', alt: 'United Nations Office for Project Services (UNOPS)' },
-    { src: '/consulting-page-images/WHO.jpg', alt: 'World Health Organization (WHO)' },
+    { src: '/consulting-page-images/WHO-Logo-new.jpeg', alt: 'World Health Organization (WHO)' },
     { src: '/consulting-page-images/sbi-caps.png', alt: 'SBI Capital Markets Limited (SBICAPS)' },
 ];
 

@@ -174,10 +174,10 @@ export const english = {
         "subtitle": "Discover what our partners say about our commitment to excellence.",
         "items": [
             {
-                "name": "International AIDS Vaccine Initiative (IAVI)",
+                "name": "World Health Organization (SEARO)",
                 "role": "",
-                "content": "We really appreciate the efforts of entire TechInvention Team in delivering the report",
-                "image": "testimonial_1"
+                "content": "We commend Techinvention for its professionalism, technical expertise and commitment throughout the successful delivery of the assignment.",
+                "image": "testimonial_4"
             },
             {
                 "name": "United Nations Office for Project Services (UNOPS)",
@@ -186,16 +186,16 @@ export const english = {
                 "image": "testimonial_2"
             },
             {
+                "name": "International AIDS Vaccine Initiative (IAVI)",
+                "role": "",
+                "content": "We really appreciate the efforts of entire TechInvention Team in delivering the report",
+                "image": "testimonial_1"
+            },
+            {
                 "name": "United Nations Office for Project Services (UNOPS)",
                 "role": "Vaccine Analytics Training",
                 "content": "TechInvention successfully delivered a comprehensive vaccine analytics training programme, combining virtual learning with in-person practical and facility-based sessions.",
                 "image": "testimonial_3"
-            },
-            {
-                "name": "World Health Organization (SEARO)",
-                "role": "",
-                "content": "We commend Techinvention for its professionalism, technical expertise and commitment throughout the successful delivery of the assignment.",
-                "image": "testimonial_4"
             }
         ],
         "tag": "Global Partnerships"
@@ -1269,20 +1269,20 @@ export const english = {
         "callToAction": "Advancing healthcare ambitions into scalable global impact. Partner with TechInvention to design, build and strengthen future-ready vaccine, biologics and healthcare manufacturing ecosystems.",
         "testimonials": [
             {
-                "client": "IAVI",
-                "feedback": "We really appreciate the efforts of entire TechInvention Team in delivering the report"
+                "client": "World Health Organization (SEARO)",
+                "feedback": "We commend Techinvention for its professionalism, technical expertise and commitment throughout the successful delivery of the assignment."
             },
             {
                 "client": "UNOPS – Biosafety & Biosecurity Training",
                 "feedback": "The training delivered by TechInvention significantly strengthened participants’ theoretical understanding and practical competencies in biosafety and biosecurity."
             },
             {
-                "client": "UNOPS – Vaccine Analytics Training",
-                "feedback": "TechInvention successfully delivered a comprehensive vaccine analytics training programme, combining virtual learning with in-person practical and facility-based sessions."
+                "client": "IAVI",
+                "feedback": "We really appreciate the efforts of entire TechInvention Team in delivering the report"
             },
             {
-                "client": "World Health Organization (SEARO)",
-                "feedback": "We commend Techinvention for its professionalism, technical expertise and commitment throughout the successful delivery of the assignment."
+                "client": "UNOPS – Vaccine Analytics Training",
+                "feedback": "TechInvention successfully delivered a comprehensive vaccine analytics training programme, combining virtual learning with in-person practical and facility-based sessions."
             }
         ],
         "desc": "TechInvention supports governments, funding agencies, manufacturers, investors and research institutions in shaping vaccine and biopharmaceutical manufacturing infrastructure.",
