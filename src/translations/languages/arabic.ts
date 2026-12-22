@@ -35,6 +35,7 @@ export const arabic = {
         "manufacturing": "التصنيع",
         "consulting": "الاستشارات",
         "training": "التدريب",
+        "blog": "المدونة",
         "careers": "الوظائف",
         "csr": "المسؤولية المجتمعية للشركات (CSR)",
         "awardsCertifications": "الجوائز والشهادات",
@@ -528,8 +529,8 @@ export const arabic = {
         ]
     },
     "blogs": {
-        "titlePrefix": "أحدث",
-        "titleHighlight": "المقالات والرؤى",
+        "titlePrefix": "مقالات",
+        "titleHighlight": "المدونة",
         "desc": "ابق على اطلاع دائم باكتشافاتنا العلمية وإنجازاتنا الصناعية.",
         "viewAll": "عرض كافة المقالات",
         "readMore": "اقرأ المزيد",

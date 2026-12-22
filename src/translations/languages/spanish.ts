@@ -35,6 +35,7 @@ export const spanish = {
         "manufacturing": "Fabricación",
         "consulting": "Consultoría",
         "training": "Capacitación",
+        "blog": "Blog",
         "careers": "Carreras",
         "csr": "CSR",
         "awardsCertifications": "Premios y certificaciones",
@@ -546,8 +547,8 @@ export const spanish = {
         ]
     },
     "blogs": {
-        "titlePrefix": "Últimas",
-        "titleHighlight": "Perspectivas",
+        "titlePrefix": "Nuestros",
+        "titleHighlight": "Blogs",
         "desc": "Manténgase informado sobre nuestros avances científicos y logros industriales.",
         "viewAll": "Ver Todos los Artículos",
         "readMore": "Leer Más",

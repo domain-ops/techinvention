@@ -35,6 +35,7 @@ export const english = {
         "manufacturing": "Manufacturing",
         "consulting": "Consulting",
         "training": "Training",
+        "blog": "Blog",
         "careers": "Careers",
         "csr": "CSR",
         "awardsCertifications": "Awards & Certifications",
@@ -547,8 +548,8 @@ export const english = {
         ]
     },
     "blogs": {
-        "titlePrefix": "Latest",
-        "titleHighlight": "Insights",
+        "titlePrefix": "Our",
+        "titleHighlight": "Blogs",
         "desc": "Explore expert perspectives, industry updates, and breakthrough developments in healthcare and biotechnology.",
         "viewAll": "View All Blogs",
         "readMore": "Read More",

@@ -35,6 +35,7 @@ export const hindi = {
         "manufacturing": "विनिर्माण",
         "consulting": "परामर्श",
         "training": "प्रशिक्षण",
+        "blog": "ब्लॉग",
         "careers": "करियर",
         "csr": "सीएसआर (CSR)",
         "awardsCertifications": "पुरस्कार एवं प्रमाणन",
@@ -546,8 +547,8 @@ export const hindi = {
         ]
     },
     "blogs": {
-        "titlePrefix": "नवीनतम",
-        "titleHighlight": "विचार और लेख",
+        "titlePrefix": "हमारे",
+        "titleHighlight": "ब्लॉग",
         "desc": "हमारी वैज्ञानिक सफलताओं और औद्योगिक उपलब्धियों से अवगत रहें।",
         "viewAll": "सभी ब्लॉग देखें",
         "readMore": "और पढ़ें",

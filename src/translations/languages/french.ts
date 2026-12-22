@@ -35,6 +35,7 @@ export const french = {
         "manufacturing": "Fabrication",
         "consulting": "Conseil",
         "training": "Formation",
+        "blog": "Blog",
         "careers": "Carrières",
         "csr": "CSR",
         "awardsCertifications": "Récompenses et certifications",
@@ -528,8 +529,8 @@ export const french = {
         ]
     },
     "blogs": {
-        "titlePrefix": "Dernières",
-        "titleHighlight": "Perspectives",
+        "titlePrefix": "Nos",
+        "titleHighlight": "Blogs",
         "desc": "Restez informés de nos percées scientifiques et réalisations industrielles.",
         "viewAll": "Voir Tous les Articles",
         "readMore": "Lire la Suite",

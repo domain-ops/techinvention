@@ -35,6 +35,7 @@ export const turkish = {
         "manufacturing": "Üretim",
         "consulting": "Danışmanlık",
         "training": "Eğitim",
+        "blog": "Blog",
         "careers": "Kariyer",
         "csr": "CSR",
         "awardsCertifications": "Ödüller ve Sertifikalar",
@@ -528,8 +529,8 @@ export const turkish = {
         ]
     },
     "blogs": {
-        "titlePrefix": "En Güncel",
-        "titleHighlight": "Görüşler ve Yayınlar",
+        "titlePrefix": "Blog",
+        "titleHighlight": "Yazılarımız",
         "desc": "Bilimsel keşiflerimiz ve endüstriyel başarılarımızdan haberdar olun.",
         "viewAll": "Tüm Blogları Görüntüle",
         "readMore": "Devamını Oku",

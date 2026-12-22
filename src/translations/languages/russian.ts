@@ -28,6 +28,7 @@ export const russian = {
         "consulting": "Консалтинг",
         "products": "Продукты",
         "training": "Обучение",
+        "blog": "Блог",
         "careers": "Карьера",
         "contactUs": "Связаться с нами",
         "about": "О компании",
@@ -546,8 +547,8 @@ export const russian = {
         ]
     },
     "blogs": {
-        "titlePrefix": "Свежие",
-        "titleHighlight": "Публикации",
+        "titlePrefix": "Наши",
+        "titleHighlight": "Блоги",
         "desc": "Будьте в курсе наших научных прорывов и производственных достижений.",
         "viewAll": "Все Статьи",
         "readMore": "Читать Далее",

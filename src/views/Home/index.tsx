@@ -12,6 +12,7 @@ const GlobalProjects = dynamic(() => import('./sections/GlobalProjects'));
 const Testimonials = dynamic(() => import('./sections/Testimonials/TestimonialsAnimated'));
 const FAQSection = dynamic(() => import('./sections/FAQ'));
 const Publications = dynamic(() => import('./sections/Publications'));
+const Blogs = dynamic(() => import('./sections/Blogs'));
 
 const Home = () => {
     return (
@@ -33,6 +34,8 @@ const Home = () => {
             <Publications />
 
             <FAQSection />
+
+            <Blogs />
         </div>
     );
 };
