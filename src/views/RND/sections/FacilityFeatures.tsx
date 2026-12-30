@@ -25,7 +25,7 @@ const features = [
         cardBg: 'bg-[#1955A6]', // Brand Blue
         iconColor: 'text-[#1955A6]',
         shadowColor: 'hover:shadow-blue-900/20',
-        points: ['5L & 20L Fermentors', 'State-of-the-Art Equipment']
+        points: ['3L, 5L & 20L Fermentors', 'State-of-the-Art Equipment']
     },
 
     {
